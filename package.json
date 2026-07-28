@@ -1,0 +1,11 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio of Mikhail Renkov, deployed on Cloudflare Pages",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/",
+    "dev": "wrangler pages dev ."
+  }
+}
