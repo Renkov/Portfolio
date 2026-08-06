@@ -3,4 +3,4 @@ Allow: /
 Disallow: /contact-thanks.html
 Disallow: /contact-error.html
 
-Sitemap: https://renkov.github.io/Portfolio/sitemap.xml
+Sitemap: https://renkov.pages.dev/sitemap.xml
