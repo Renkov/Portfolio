@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://renkov.github.io/Portfolio/</loc>
+    <loc>https://renkov.pages.dev/</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://renkov.github.io/Portfolio/ntt.html</loc>
+    <loc>https://renkov.pages.dev/ntt.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://renkov.github.io/Portfolio/bbva.html</loc>
+    <loc>https://renkov.pages.dev/bbva.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://renkov.github.io/Portfolio/retail.html</loc>
+    <loc>https://renkov.pages.dev/retail.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://renkov.github.io/Portfolio/flamenco.html</loc>
+    <loc>https://renkov.pages.dev/flamenco.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://renkov.github.io/Portfolio/SNB.html</loc>
+    <loc>https://renkov.pages.dev/SNB.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://renkov.github.io/Portfolio/hortagas.html</loc>
+    <loc>https://renkov.pages.dev/hortagas.html</loc>
     <priority>0.7</priority>
   </url>
 </urlset>
