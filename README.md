@@ -1,4 +1,4 @@
-# Portfolio — Mikhail Renkov
+# Portfolio — Miguel Renkov
 
 Static portfolio site (HTML + Bootstrap 5) with two Cloudflare Pages Functions that
 handle contact without exposing a phone number or an email endpoint to scrapers.
