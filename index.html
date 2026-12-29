@@ -22,15 +22,32 @@
     section{padding:58px 0;border-top:1px solid var(--line)}h2{font-size:clamp(1.8rem,3.8vw,2.7rem);line-height:1.15;letter-spacing:-.045em;margin:0 0 16px}h3{line-height:1.3;margin:0 0 8px;font-size:1.18rem}p{margin:0 0 14px}.muted{color:var(--muted)}.columns,.cards{display:grid;gap:18px}.columns{grid-template-columns:1fr 1fr}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:22px;min-width:0}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.tag{border:1px solid #315049;background:#142c31;border-radius:999px;color:#b9f1e4;padding:4px 11px;font-size:.87rem}.timeline{display:grid;gap:12px;margin-top:20px}.job{display:grid;grid-template-columns:165px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}.date{font-size:.9rem;color:var(--accent);font-weight:650}.job p{margin:0;color:var(--muted)}.archive{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.archive a{border:1px solid var(--line);padding:7px 12px;border-radius:8px}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}form{display:grid;gap:12px}label{font-size:.9rem;color:var(--muted)}input,textarea{width:100%;display:block;margin-top:4px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;color:var(--text);font:inherit}textarea{resize:vertical}.honeypot{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.9rem}.links{display:flex;gap:18px;flex-wrap:wrap}
     @media(max-width:760px){.wrap{width:calc(100% - 32px)}.bar{padding:14px 0;align-items:flex-start;flex-direction:column;gap:8px}nav{gap:12px}.hero{padding:44px 0}.hero-grid,.columns,.cards,.contact-grid{grid-template-columns:1fr}.hero-grid{gap:24px}.portrait{justify-self:start;max-width:220px}.job{grid-template-columns:1fr;gap:4px}section{padding:38px 0}html{scroll-padding-top:120px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
     .archive-cards{margin-top:18px}.work-card{display:block;overflow:hidden;border:1px solid var(--line);border-radius:15px;background:var(--panel);color:var(--text)}.work-card:hover{text-decoration:none;border-color:var(--accent)}.work-card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--panel)}.work-card span{display:block;padding:15px 18px}.work-card strong,.work-card small{display:block}.work-card small{color:var(--muted);font-size:.88rem}
-  </style>
+  
+/* Generative artwork and typography */
+:root{--accent:#8be2cf;--gold:#e4ba83;--bg:#0b141e;--panel:#132330;--line:#2a3c48;--muted:#a9bac5}
+header{background:#0b141ef2;backdrop-filter:blur(14px)}.brand span{color:var(--gold)}
+.hero{position:relative;overflow:hidden;padding:70px 0 64px;background:radial-gradient(ellipse at 82% 45%,#173b42 0,transparent 46%),radial-gradient(ellipse at 8% 0%,#20292c 0,transparent 38%),var(--bg)}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(#8be2cf0a 1px,transparent 1px),linear-gradient(90deg,#8be2cf0a 1px,transparent 1px);background-size:38px 38px;mask-image:linear-gradient(to bottom,#0008,transparent 95%)}
+.hero-grid{position:relative;grid-template-columns:1.15fr .85fr;gap:40px}.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(2.8rem,5.9vw,5.3rem);letter-spacing:-.065em}.hero h1 span{font-style:italic;color:#e5c597}.hero h2{font-size:clamp(1.25rem,2.4vw,1.8rem);font-weight:550;letter-spacing:-.025em}.eyebrow{color:var(--accent)}
+section h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.05em}.btn{border-radius:5px}.btn.primary,button{background:var(--accent);border-color:var(--accent);color:#10221f}.btn:hover,button:hover{filter:brightness(1.08)}
+.art-panel{position:relative;width:100%;aspect-ratio:1.14;max-width:480px;justify-self:end;isolation:isolate;border:1px solid #52736d80;border-radius:4px;background:radial-gradient(ellipse at center,#1c3e42a0,#0d1b25a0 68%);overflow:hidden}
+.art-panel:before,.art-panel:after{content:"";position:absolute;z-index:2;pointer-events:none;width:15px;height:15px;border-color:var(--gold);border-style:solid}.art-panel:before{top:0;left:0;border-width:1px 0 0 1px}.art-panel:after{bottom:0;right:0;border-width:0 1px 1px 0}
+.art-grid{position:absolute;inset:0;background-image:linear-gradient(#8be2cf12 1px,transparent 1px),linear-gradient(90deg,#8be2cf12 1px,transparent 1px);background-size:24px 24px;mask-image:radial-gradient(ellipse,#000 20%,transparent 80%);pointer-events:none}
+.art-canvas,.art-fallback{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.art-canvas{opacity:0}.art-panel[data-ready] .art-canvas{opacity:1}.art-panel[data-ready] .art-fallback{display:none}.art-fallback{padding:10%;color:var(--accent);opacity:.7}
+.art-index{position:absolute;left:12px;top:8px;color:#a6c5ba;font:11px/1.5 ui-monospace,monospace;letter-spacing:.1em;opacity:.8}.motion-toggle{position:absolute;right:10px;bottom:10px;z-index:3;font:11px/1.3 ui-monospace,monospace;padding:6px 9px;border:1px solid #44615e;background:#10222be8;color:#bdd8cc;border-radius:3px;letter-spacing:.02em}.motion-toggle[hidden]{display:none}
+.profile-photo{float:left;width:76px;height:76px;object-fit:cover;border:1px solid #52736d;border-radius:4px;margin:2px 16px 8px 0}.card,.work-card{border-radius:7px}.tag{border-radius:4px;background:#18302f;border-color:#31534d}.work-card{transition:border-color .2s,transform .2s}.work-card:hover{transform:translateY(-3px)}
+.ascii-divider{height:66px;position:relative;overflow:hidden;pointer-events:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(90deg,#102029,#14282b 55%,#102029)}.ascii-divider canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.7}.ascii-divider+section{border-top:0}
+@media(max-width:760px){.hero{padding:36px 0 34px}.hero-grid{grid-template-columns:1fr;gap:24px}.art-panel{justify-self:start;max-width:400px;aspect-ratio:1.45}.ascii-divider{height:46px}.hero h1{font-size:clamp(2.8rem,11vw,4.6rem)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.motion-toggle{display:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="#top">Miguel Renkov<span>.</span></a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div></header>
 <main id="main">
-<div id="top" class="hero"><div class="wrap hero-grid"><div><p class="eyebrow">Fuerteventura, Spain · Open to remote roles</p><h1>Miguel Renkov</h1><h2>Full Stack Developer</h2><p class="lead">I build web applications and APIs, connecting frontend interfaces with backend services and databases. My experience includes passenger information systems and real-time flight data integrations.</p><div class="actions"><a class="btn primary" href="#experience">View experience</a><a class="btn" href="#contact">Get in touch</a></div></div><div class="portrait"><img src="assets/img/retrato.jpg" alt="Portrait of Miguel Renkov" width="400" height="400"><p>Full Stack Development · Spain</p></div></div></div>
-<section id="about"><div class="wrap"><p class="eyebrow">Profile</p><h2>About me</h2><div class="columns"><div><p class="muted">I work across frontend and backend development, with experience in corporate applications, transport systems and web platforms. I have collaborated on React interfaces, Python-based passenger information systems and PHP, Laravel and Node.js projects.</p><p class="muted">My background in design helps me approach interfaces with usability in mind. I am interested in stable Full Stack Developer opportunities, preferably remote from Spain.</p></div><div id="services" class="card"><h3>Technical skills</h3><p class="muted">Frontend</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Vue</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Tailwind CSS</span></div><p class="muted" style="margin-top:16px">Backend &amp; data</p><div class="tags"><span class="tag">Python</span><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">REST APIs</span><span class="tag">GraphQL</span><span class="tag">MySQL</span></div><p class="muted" style="margin-top:16px">Tools</p><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Docker</span><span class="tag">AWS</span><span class="tag">CI/CD</span><span class="tag">Cloudflare Pages</span></div></div></div></div></section>
-<span id="resume"></span><section id="experience"><div class="wrap"><p class="eyebrow">Career</p><h2>Professional experience</h2><div class="timeline">
+<div id="top" class="hero"><div class="wrap hero-grid"><div><p class="eyebrow">Fuerteventura, Spain · Open to remote roles</p><h1>Miguel <span>Renkov</span></h1><h2>Full Stack Developer</h2><p class="lead">I build web applications and APIs, connecting frontend interfaces with backend services and databases. My experience includes passenger information systems and real-time flight data integrations.</p><div class="actions"><a class="btn primary" href="#experience">View experience</a><a class="btn" href="#contact">Get in touch</a></div></div><div class="art-panel"><div class="art-grid" aria-hidden="true"></div><svg class="art-fallback" aria-hidden="true" viewBox="0 0 240 180" fill="none" stroke="currentColor" stroke-width=".7"><g transform="translate(120 90) rotate(-23)"><ellipse rx="91" ry="48"/><ellipse rx="82" ry="42"/><ellipse rx="73" ry="36"/><ellipse rx="64" ry="30"/><ellipse rx="55" ry="24"/><ellipse rx="46" ry="18"/></g></svg><canvas class="art-canvas" aria-hidden="true"></canvas><span class="art-index" aria-hidden="true">01 / 03</span><button class="motion-toggle" type="button" aria-label="Pause decorative animations" aria-pressed="false" hidden>Pause motion</button></div></div></div>
+<section id="about"><div class="wrap"><p class="eyebrow">Profile</p><h2>About me</h2><div class="columns"><div><img class="profile-photo" src="assets/img/retrato.jpg" alt="Portrait of Miguel Renkov" width="76" height="76" loading="lazy"><p class="muted">I work across frontend and backend development, with experience in corporate applications, transport systems and web platforms. I have collaborated on React interfaces, Python-based passenger information systems and PHP, Laravel and Node.js projects.</p><p class="muted">My background in design helps me approach interfaces with usability in mind. I am interested in stable Full Stack Developer opportunities, preferably remote from Spain.</p></div><div id="services" class="card"><h3>Technical skills</h3><p class="muted">Frontend</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Vue</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Tailwind CSS</span></div><p class="muted" style="margin-top:16px">Backend &amp; data</p><div class="tags"><span class="tag">Python</span><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">REST APIs</span><span class="tag">GraphQL</span><span class="tag">MySQL</span></div><p class="muted" style="margin-top:16px">Tools</p><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Docker</span><span class="tag">AWS</span><span class="tag">CI/CD</span><span class="tag">Cloudflare Pages</span></div></div></div></div></section>
+<div class="ascii-divider" aria-hidden="true"><canvas class="wave-canvas"></canvas></div><span id="resume"></span><section id="experience"><div class="wrap"><p class="eyebrow">Career</p><h2>Professional experience</h2><div class="timeline">
 <article class="job"><div class="date">Feb 2025 – Jan 2026</div><div><h3>Full Stack Developer · Taxixi / Ecoentradas</h3><p>Developed and maintained separate web projects using PHP and Laravel or React and Node.js. Integrated AENA flight data, built administration tools and worked with MySQL.</p></div></article>
 <article class="job"><div class="date">2023 – 2024</div><div><h3>Software Developer (Python) · CAF</h3><p>Worked on passenger information systems for trains and metro, including interfaces for a new train project in Sweden. Worked at CAF through Joifi.</p></div></article>
 <article class="job"><div class="date">2022 – 2023</div><div><h3>Managed Services Engineer · NTT DATA</h3><p>Developed React features for an internal user execution management application for Inditex. Resolved incidents and improved stability with a team of five engineers.</p></div></article>
@@ -41,7 +58,108 @@
 </div></div></section>
 <section id="projects"><div class="wrap"><p class="eyebrow">Selected work</p><h2>Project experience</h2><div class="cards"><article class="card"><p class="eyebrow">Data integration</p><h3>Taxixi / Ecoentradas</h3><p class="muted">AENA flight data integration, administration interfaces and MySQL data management.</p><div class="tags"><span class="tag">APIs</span><span class="tag">MySQL</span></div></article><article class="card"><p class="eyebrow">Rail transport</p><h3>CAF</h3><p class="muted">Passenger information displays for rail and metro projects, including a project in Sweden.</p><div class="tags"><span class="tag">Python</span></div></article><article class="card"><p class="eyebrow">Enterprise application</p><h3>NTT DATA · Inditex</h3><p class="muted">React development and maintenance of an internal application for managing user executions.</p><div class="tags"><span class="tag">React</span></div></article></div><div id="portfolio"><h3 style="margin-top:30px">Web project archive</h3><p class="muted">Selected earlier projects and design work.</p><div class="cards archive-cards"><a class="work-card" href="ntt.html"><img src="assets/img/portfolio/ntt123.jpg" alt="" loading="lazy" width="800" height="450"><span><strong>NTT DATA</strong><small>Application development · View project</small></span></a><a class="work-card" href="bbva.html"><img src="assets/img/portfolio/bbva12.jpg" alt="" loading="lazy" width="800" height="450"><span><strong>BBVA</strong><small>Application design · View project</small></span></a><a class="work-card" href="retail.html"><img src="assets/img/portfolio/retail-details.jpg" alt="" loading="lazy" width="800" height="450"><span><strong>Retail Data</strong><small>Web design · View project</small></span></a><a class="work-card" href="flamenco.html"><img src="assets/img/portfolio/flamenco32.jpg" alt="" loading="lazy" width="800" height="450"><span><strong>Flamenco Lagoon</strong><small>Web design · View project</small></span></a><a class="work-card" href="SNB.html"><img src="assets/img/portfolio/snb31.jpg" alt="" loading="lazy" width="800" height="450"><span><strong>Salud Nutricion y Bienestar</strong><small>Web design and maintenance · View project</small></span></a><a class="work-card" href="hortagas.html"><img src="assets/img/portfolio/hortagas12.jpg" alt="" loading="lazy" width="800" height="450"><span><strong>Hortagas</strong><small>Web maintenance · View project</small></span></a></div></div></div></section>
 <section id="education"><div class="wrap"><p class="eyebrow">Education</p><h2>Training</h2><div class="columns"><article class="card"><p class="date">2018 – 2019</p><h3>Master in Full Stack Development</h3><p class="muted">Upgrade Hub</p></article><article class="card"><p class="date">2014 – 2015</p><h3>Higher Technician in Marketing and Commercial Management</h3><p class="muted">IES Jaime Ferrán</p></article></div></div></section>
-<section id="contact"><div class="wrap"><p class="eyebrow">Contact</p><h2>Get in touch</h2><div class="contact-grid"><div><p class="muted">Based in Fuerteventura, Spain. Available for remote Full Stack Developer opportunities.</p><p><a href="mailto:miguel.trabajomadrid@gmail.com">miguel.trabajomadrid@gmail.com</a></p><div class="links"><a href="https://github.com/Renkov">GitHub</a><a href="https://www.linkedin.com/in/mikhail-renkov/">LinkedIn</a></div><form action="/wa" method="post" style="margin-top:22px"><input type="hidden" name="text" value="Hi Miguel, I found your portfolio and would like to talk."><div class="cf-turnstile" data-sitekey="0x4AAAAAAEIQzn4lvNiHlOWR" data-theme="dark"></div><button type="submit">Open WhatsApp chat</button></form></div><form action="/contact" method="post"><label>Name<input name="name" required autocomplete="name"></label><label>Email<input type="email" name="email" required autocomplete="email"></label><label>Subject<input name="subject" required></label><label>Message<textarea name="message" rows="4" required></textarea></label><div class="honeypot" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div><div class="cf-turnstile" data-sitekey="0x4AAAAAAEIQzn4lvNiHlOWR" data-theme="dark"></div><button type="submit">Send message</button></form></div></div></section>
+<div class="ascii-divider" aria-hidden="true"><canvas class="wave-canvas"></canvas></div><section id="contact"><div class="wrap"><p class="eyebrow">Contact</p><h2>Get in touch</h2><div class="contact-grid"><div><p class="muted">Based in Fuerteventura, Spain. Available for remote Full Stack Developer opportunities.</p><p><a href="mailto:miguel.trabajomadrid@gmail.com">miguel.trabajomadrid@gmail.com</a></p><div class="links"><a href="https://github.com/Renkov">GitHub</a><a href="https://www.linkedin.com/in/mikhail-renkov/">LinkedIn</a></div><form action="/wa" method="post" style="margin-top:22px"><input type="hidden" name="text" value="Hi Miguel, I found your portfolio and would like to talk."><div class="cf-turnstile" data-sitekey="0x4AAAAAAEIQzn4lvNiHlOWR" data-theme="dark"></div><button type="submit">Open WhatsApp chat</button></form></div><form action="/contact" method="post"><label>Name<input name="name" required autocomplete="name"></label><label>Email<input type="email" name="email" required autocomplete="email"></label><label>Subject<input name="subject" required></label><label>Message<textarea name="message" rows="4" required></textarea></label><div class="honeypot" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div><div class="cf-turnstile" data-sitekey="0x4AAAAAAEIQzn4lvNiHlOWR" data-theme="dark"></div><button type="submit">Send message</button></form></div></div></section>
 </main><footer><div class="wrap">Miguel Renkov · Full Stack Developer</div></footer>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
+<script>
+(function(){
+  'use strict';
+  const panel=document.querySelector('.art-panel');
+  const toggle=document.querySelector('.motion-toggle');
+  const canvases=Array.from(document.querySelectorAll('.art-canvas,.wave-canvas'));
+  if(!panel||!toggle||!canvases.length)return;
+  const media=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const items=canvases.map(canvas=>({canvas,ctx:canvas.getContext('2d'),visible:false,w:0,h:0,dpr:1})).filter(item=>item.ctx);
+  if(!items.length)return;
+  let paused=false,frame=0,last=0,clock=0;
+  const palette=['#315b59','#42776e','#5b9688','#82bca7','#b3d4b8','#e3c698','#f3d9aa'];
+  const glyphs='.,:;irsXA253hMHGS#9B&@';
+  const clamp=(n,lo,hi)=>Math.max(lo,Math.min(hi,n));
+  function size(item){
+    const rect=item.canvas.getBoundingClientRect();
+    const w=Math.round(rect.width),h=Math.round(rect.height),dpr=Math.min(window.devicePixelRatio||1,2);
+    if(!w||!h)return;
+    if(item.w===w&&item.h===h&&item.dpr===dpr)return;
+    item.w=w;item.h=h;item.dpr=dpr;
+    item.canvas.width=Math.round(w*dpr);item.canvas.height=Math.round(h*dpr);
+    item.ctx.setTransform(dpr,0,0,dpr,0,0);
+    draw(item,clock);
+  }
+  function torus(ctx,w,h,t){
+    const cw=7.2,ch=11.5,cols=Math.floor(w/cw),rows=Math.floor(h/ch);
+    if(cols<4||rows<4)return;
+    const depth=new Float32Array(cols*rows);depth.fill(-Infinity);
+    const light=new Float32Array(cols*rows);light.fill(-1);
+    const ax=.88+.22*Math.sin(t*.23),ay=.35+t*.12,az=-.28+.18*Math.sin(t*.19);
+    const sx=Math.sin(ax),cx=Math.cos(ax),sy=Math.sin(ay),cy=Math.cos(ay),sz=Math.sin(az),cz=Math.cos(az);
+    const scale=Math.min(w/3.65,h/3.05),ox=w*.5,oy=h*.49;
+    for(let i=0;i<180;i++){
+      const u=i*Math.PI*2/180,cu=Math.cos(u),su=Math.sin(u);
+      for(let j=0;j<72;j++){
+        const v=j*Math.PI*2/72,cv=Math.cos(v),sv=Math.sin(v),r=1.02+.43*cv;
+        let x=r*cu,y=r*su,z=.43*sv,nx=cv*cu,ny=cv*su,nz=sv;
+        let q=y*cx-z*sx;z=y*sx+z*cx;y=q;
+        q=ny*cx-nz*sx;nz=ny*sx+nz*cx;ny=q;
+        q=x*cy+z*sy;z=-x*sy+z*cy;x=q;
+        q=nx*cy+nz*sy;nz=-nx*sy+nz*cy;nx=q;
+        q=x*cz-y*sz;y=x*sz+y*cz;x=q;
+        q=nx*cz-ny*sz;ny=nx*sz+ny*cz;nx=q;
+        const f=4/(4-z),col=Math.floor((ox+x*scale*f)/cw),row=Math.floor((oy+y*scale*f)/ch);
+        if(col<0||col>=cols||row<0||row>=rows)continue;
+        const k=row*cols+col;if(z<depth[k])continue;
+        const diffuse=clamp(-.36*nx-.5*ny+.77*nz,0,1);
+        const spec=Math.pow(clamp(-.25*nx-.39*ny+.89*nz,0,1),16);
+        depth[k]=z;light[k]=clamp(.13+.67*diffuse+.27*spec,0,1);
+      }
+    }
+    ctx.font='11px ui-monospace, SFMono-Regular, Consolas, monospace';ctx.textBaseline='top';
+    const left=(w-cols*cw)/2,top=(h-rows*ch)/2;
+    for(let k=0;k<light.length;k++){
+      if(light[k]<0)continue;
+      const l=light[k],col=k%cols,row=Math.floor(k/cols);
+      ctx.fillStyle=palette[Math.min(palette.length-1,Math.floor(l*palette.length))];
+      ctx.fillText(glyphs[Math.min(glyphs.length-1,Math.floor(l*(glyphs.length-1)))],left+col*cw,top+row*ch);
+    }
+  }
+  function waves(ctx,w,h,t){
+    const step=8,cols=Math.ceil(w/step);ctx.font='11px ui-monospace, monospace';ctx.textBaseline='middle';
+    for(let band=0;band<3;band++){
+      ctx.fillStyle=['#42776e','#80b5a2','#b9a17c'][band];
+      for(let i=0;i<cols;i++){
+        const x=i*step,phase=x/Math.max(w,1)*Math.PI*5+t*(.24+band*.035)+band*.9;
+        const y=h*.5+Math.sin(phase)*h*.19+Math.sin(x*.018-t*.18+band)*h*.07+(band-1)*h*.13;
+        ctx.fillText(['·',':','.','+'][(i+band)%4],x,y);
+      }
+    }
+  }
+  function draw(item,t){
+    if(!item.w||!item.h)return;
+    item.ctx.clearRect(0,0,item.w,item.h);
+    if(item.canvas.classList.contains('art-canvas'))torus(item.ctx,item.w,item.h,t);
+    else waves(item.ctx,item.w,item.h,t);
+  }
+  function tick(now){
+    frame=0;if(document.hidden||paused||media.matches||!items.some(i=>i.visible))return;
+    if(!last||now-last>=50){if(last)clock+=Math.min(now-last,100)/1000;last=now;items.filter(i=>i.visible).forEach(i=>draw(i,clock));}
+    frame=requestAnimationFrame(tick);
+  }
+  function refresh(){
+    if(frame)cancelAnimationFrame(frame);frame=0;last=0;
+    items.forEach(i=>{size(i);if(i.visible)draw(i,clock);});
+    if(!document.hidden&&!paused&&!media.matches&&items.some(i=>i.visible))frame=requestAnimationFrame(tick);
+  }
+  const observer='IntersectionObserver' in window?new IntersectionObserver(entries=>{
+    entries.forEach(e=>{const item=items.find(i=>i.canvas===e.target);if(item)item.visible=e.isIntersecting;});refresh();
+  },{rootMargin:'80px'}):null;
+  items.forEach(i=>{size(i);if(observer)observer.observe(i.canvas);else i.visible=true;});
+  panel.dataset.ready='true';toggle.hidden=media.matches;
+  toggle.addEventListener('click',()=>{paused=!paused;toggle.setAttribute('aria-pressed',String(paused));toggle.setAttribute('aria-label',paused?'Resume decorative animations':'Pause decorative animations');toggle.textContent=paused?'Resume motion':'Pause motion';refresh();});
+  const resized=()=>{items.forEach(size);refresh();};
+  if('ResizeObserver' in window){const ro=new ResizeObserver(resized);items.forEach(i=>ro.observe(i.canvas));}
+  else window.addEventListener('resize',resized,{passive:true});
+  if(media.addEventListener)media.addEventListener('change',()=>{toggle.hidden=media.matches;refresh();});
+  document.addEventListener('visibilitychange',refresh);refresh();
+})();
+</script>
 </body></html>
